@@ -12,7 +12,7 @@ import {
 
 function Home() {
 
-  const [showFilter, setShowFilter] = useState(true);
+  const [showFilter, setShowFilter] = useState(false);
   const [flight, setFlight] = useState(flightsOptions);
   const [filterOptionsSelected, setFilterOptionsSelected] = useState([]);
 
@@ -42,7 +42,7 @@ function Home() {
     }
   };
 
-  
+
   const handleCheckboxChange = (e) => {
     const { value, checked } = e.target;
 
